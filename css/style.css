@@ -2400,6 +2400,15 @@ body.lang-hi .parent-address {
   line-height: 1.6;
 }
 
+body.lang-ml #portrait-title,
+body.lang-ta #portrait-title,
+body.lang-hi #portrait-title {
+  font-family: var(--font-serif-display);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+}
+
 /* ==========================================================================
    1. Dedicated Full-Screen Language Selection Screen
    ========================================================================== */
