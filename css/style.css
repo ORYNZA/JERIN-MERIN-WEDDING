@@ -1052,7 +1052,7 @@ h1, h2, h3, h4 {
 .portrait-img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1024 / 1536;
+  aspect-ratio: 1200 / 1600;
   object-fit: contain;
   display: block;
 }
